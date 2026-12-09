@@ -1,0 +1,75 @@
+{
+  "tps": {
+    "1": {
+      "tpsId": 1,
+      "label": "TPS 1",
+      "votes": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "invalidVotes": 0,
+      "isFinalized": false,
+      "updatedAt": null
+    },
+    "2": {
+      "tpsId": 2,
+      "label": "TPS 2",
+      "votes": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "invalidVotes": 0,
+      "isFinalized": false,
+      "updatedAt": null
+    },
+    "3": {
+      "tpsId": 3,
+      "label": "TPS 3",
+      "votes": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "invalidVotes": 0,
+      "isFinalized": false,
+      "updatedAt": null
+    },
+    "4": {
+      "tpsId": 4,
+      "label": "TPS 4",
+      "votes": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "invalidVotes": 0,
+      "isFinalized": false,
+      "updatedAt": null
+    },
+    "5": {
+      "tpsId": 5,
+      "label": "TPS 5",
+      "votes": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "invalidVotes": 0,
+      "isFinalized": false,
+      "updatedAt": null
+    }
+  },
+  "lastUpdated": null
+}

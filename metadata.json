@@ -1,0 +1,6 @@
+{
+  "name": "Real Count 5 TPS",
+  "description": "Website Real Count perhitungan suara secara real-time untuk 5 TPS dengan Dashboard Publik dan Panel Input Timses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
